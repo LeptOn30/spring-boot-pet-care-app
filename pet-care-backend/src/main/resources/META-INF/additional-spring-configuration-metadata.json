@@ -1,0 +1,12 @@
+{"properties": [
+  {
+    "name": "spring.application.api.version",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.application.api.version'"
+  },
+  {
+    "name": "spring.application.api.path",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.application.api.path'"
+  }
+]}
